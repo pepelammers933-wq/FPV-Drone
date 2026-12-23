@@ -1,0 +1,29 @@
+Kategorie;Teil;Menge;Spezifikation;Optional
+Antrieb;Motor 1404;4;2750-3800 KV, Lochbild 9x9 mm;nein
+Antrieb;Propeller 3 Zoll;4;Passend zur Motorwelle, meist 1,5 mm (Ersatzsätze mitbestellen);nein
+Elektronik;AIO-Board (FC + 4-in-1-Regler);1;25,5x25,5 mm, 4S, mind. 20 A;nein
+Elektronik;Empfänger ELRS 2,4 GHz mit Antenne;1;Entfällt, wenn im AIO integriert;nein
+Elektronik;GPS-Modul;1;max. 20x20 mm;ja
+Elektronik;Buzzer;1;;ja
+Elektronik;Kondensator Low-ESR;1;Für den Akkuanschluss, oft beim AIO dabei;nein
+Elektronik;XT30-Stromkabel;1;Oft beim AIO dabei;nein
+Video;FPV-Kamera analog;1;19 mm breit;nein
+Video;Videosender (VTX) mit Antenne;1;Klein und leicht, 5,8 GHz;nein
+Rahmen;Unterplatte mit Armen;1;PETG, selbst gedruckt;nein
+Rahmen;Oberplatte;1;PETG, selbst gedruckt;nein
+Rahmen;Standoffs M2;4;20 mm, Innengewinde;nein
+Kleinteile;Schraube M2x7;16;Motoren, Einschraubtiefe vorher prüfen;nein
+Kleinteile;Schraube M2x6;4;Standoffs unten;nein
+Kleinteile;Schraube M2x5;6;4x Standoffs oben, 2x Kamera;nein
+Kleinteile;Schraube M2x12 mit Mutter;4;AIO-Befestigung;nein
+Kleinteile;Gummidämpfer und Abstandshalter M2;4;Für das AIO;nein
+Kleinteile;Akkugurt;1;;nein
+Kleinteile;Antirutsch-Pad;1;Unter dem Akku;nein
+Kleinteile;Kabelbinder und Schrumpfschlauch;1;Set;nein
+Zum Fliegen;LiPo 4S 650 mAh XT30;3;2-3 Stück;nein
+Zum Fliegen;LiPo-Ladegerät;1;4S-fähig;nein
+Zum Fliegen;Fernsteuerung ELRS;1;2,4 GHz;nein
+Zum Fliegen;FPV-Brille;1;Analog, 5,8 GHz;nein
+Werkzeug;Lötkolben mit Lötzinn;1;;nein
+Werkzeug;Inbusschlüssel 1,5 mm;1;;nein
+Werkzeug;Smoke Stopper;1;Kurzschlussschutz beim ersten Einstecken;nein
