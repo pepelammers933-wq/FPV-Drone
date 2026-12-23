@@ -1,29 +1,28 @@
-﻿Kategorie;Teil;Menge;Spezifikation;Optional
-Antrieb;Motor 1404;4;2750-3800 KV, Lochbild 9x9 mm;nein
-Antrieb;Propeller 3 Zoll;4;Passend zur Motorwelle, meist 1,5 mm (Ersatzsätze mitbestellen);nein
-Elektronik;AIO-Board (FC + 4-in-1-Regler);1;25,5x25,5 mm, 4S, mind. 20 A;nein
-Elektronik;Empfänger ELRS 2,4 GHz mit Antenne;1;Entfällt, wenn im AIO integriert;nein
-Elektronik;GPS-Modul;1;max. 20x20 mm;ja
-Elektronik;Buzzer;1;;ja
-Elektronik;Kondensator Low-ESR;1;Für den Akkuanschluss, oft beim AIO dabei;nein
-Elektronik;XT30-Stromkabel;1;Oft beim AIO dabei;nein
-Video;FPV-Kamera analog;1;19 mm breit;nein
-Video;Videosender (VTX) mit Antenne;1;Klein und leicht, 5,8 GHz;nein
-Rahmen;Unterplatte mit Armen;1;PETG, selbst gedruckt;nein
-Rahmen;Oberplatte;1;PETG, selbst gedruckt;nein
-Rahmen;Standoffs M2;4;20 mm, Innengewinde;nein
-Kleinteile;Schraube M2x7;16;Motoren, Einschraubtiefe vorher prüfen;nein
-Kleinteile;Schraube M2x6;4;Standoffs unten;nein
-Kleinteile;Schraube M2x5;6;4x Standoffs oben, 2x Kamera;nein
-Kleinteile;Schraube M2x12 mit Mutter;4;AIO-Befestigung;nein
-Kleinteile;Gummidämpfer und Abstandshalter M2;4;Für das AIO;nein
-Kleinteile;Akkugurt;1;;nein
-Kleinteile;Antirutsch-Pad;1;Unter dem Akku;nein
-Kleinteile;Kabelbinder und Schrumpfschlauch;1;Set;nein
-Zum Fliegen;LiPo 4S 650 mAh XT30;3;2-3 Stück;nein
-Zum Fliegen;LiPo-Ladegerät;1;4S-fähig;nein
-Zum Fliegen;Fernsteuerung ELRS;1;2,4 GHz;nein
-Zum Fliegen;FPV-Brille;1;Analog, 5,8 GHz;nein
-Werkzeug;Lötkolben mit Lötzinn;1;;nein
-Werkzeug;Inbusschlüssel 1,5 mm;1;;nein
-Werkzeug;Smoke Stopper;1;Kurzschlussschutz beim ersten Einstecken;nein
+﻿part,qty,unit_price,link
+Motor GEPRC SPEEDX2 1404 3000KV,4,15.50,https://www.fpv24.com/en/geprc/geprc-speedx2-1404-3000kv-fpv-motor-black
+Props Gemfan 3018 1.5mm (pack of 8: 4 CW + 4 CCW),1,3.95,https://nordfpv.com/en-de/products/gemfan-3018-hurricane-durable-2-blade-prop-1-5mm
+AIO FC/ESC HGLRC Specter 15A ELRS 2-4S,1,94.90,https://www.fpv24.com/en/hglrc/hglrc-specter-15a-elrs-aio-24s-4-in-1-flight-controller-for-fpv-drones
+ELRS receiver (built into AIO),0,0.00,
+Capacitor and XT30 pigtail (included with AIO),0,0.00,
+GPS HGLRC M100 Mini (optional),1,17.59,https://rotorama.com/product/hglrc-m100-mini-gps
+Buzzer (optional),1,,
+Camera Caddx Ratel 2 (19mm),1,42.90,https://www.fpv24.com/de/caddx/caddx-ratel-2-analoge-fpv-kamera-1200tvl-schwarz
+VTX HGLRC Zeus Nano 350mW (antenna included),1,16.29,https://www.rotorama.com/video-vysilace/hglrc-zeus-nano-vtx-25-350mw
+Bottom plate with arms (3D printed PETG),1,,
+Top plate (3D printed PETG),1,,
+M2 standoff 20mm,4,,
+Screw M2x7 (motors),16,,
+Screw M2x6 (standoffs bottom),4,,
+Screw M2x5 (standoffs top and camera),6,,
+Screw M2x12 with nut (AIO),4,,
+Rubber damper and spacer M2 (AIO),4,,
+Battery strap,1,,
+Anti-slip pad,1,,
+Zip ties and heat shrink set,1,,
+LiPo CNHL MiniStar 4S 650mAh XT30,3,12.90,https://fpv24.com/en/cnhl/cnhl-ministar-lipo-akku-650mah-148v-4s-70c-xt30u
+Charger SkyRC B6neo,1,45.90,https://fpv24.com/en/skyrc/skyrc-b6neo-ladegeraet-lipo-1-6s-10a-200w-grau
+Radio RadioMaster Pocket ELRS,1,89.90,https://www.fpv24.com/de/radiomaster/radiomaster-pocket-elrs-rc-fernsteuerung-transparent-grau
+FPV goggles Eachine EV800D,1,128.90,https://www.aerial-shop.com/en/accueil/1001-mask-goggles-fpv-eachine-ev800d.html
+Soldering iron and solder,1,,
+Hex key 1.5mm,1,,
+Smoke stopper,1,,
